@@ -1,0 +1,34 @@
+{
+    "model": "DUPA-Net",
+    "dataset": "lung",
+    "image_size": 256,
+    "num_timesteps": 2,
+    "parameters": {
+        "generator_total": 32549132,
+        "generator_trainable": 30982604,
+        "discriminator_total": 27736705,
+        "discriminator_trainable": 27736705,
+        "total": 60285837
+    },
+    "flops": {
+        "single_step": null,
+        "full_inference": null,
+        "formatted": "N/A"
+    },
+    "inference_time": {
+        "single_step_ms": 37.953221797943115,
+        "single_step_std_ms": 0.29031003088830504,
+        "full_inference_s": 0.07571791410446167,
+        "full_inference_std_s": 0.0006245828881388173,
+        "time_per_step_ms": 37.858957052230835,
+        "per_image_ms": 9.488305449485779,
+        "fps": 26.348224277871324,
+        "throughput": 52.8276570651634
+    },
+    "test_config": {
+        "batch_size": 4,
+        "num_iterations": 100,
+        "device": "cuda",
+        "cuda_available": true
+    }
+}

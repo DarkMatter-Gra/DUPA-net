@@ -1,0 +1,6 @@
+*.pyc
+saved_info/*
+saved_models/*
+__pycache__/
+*.idea
+*.pth
